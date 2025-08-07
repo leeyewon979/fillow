@@ -1,0 +1,31 @@
+* {box-sizing: border-box;}
+.contents__wrapper {
+    width: 100%;
+    height: auto;
+}
+.collection_img li {
+    list-style: none;
+    position: relative;
+    margin: 100px 15px;
+    overflow: hidden;
+}
+.collection_img img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.collection_img strong {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+.gotop__wrapper {
+    position: fixed;
+    bottom: 30px;
+    right: 40px;
+    border: 1.5px solid white;
+    border-radius: 50%;
+    padding: 2px;
+}

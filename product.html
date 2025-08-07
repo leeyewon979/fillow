@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fillow</title>
+    <link href="css/reset.css" rel="stylesheet">
+    <link href="css/header.css" rel="stylesheet">
+    <link href="css/footer.css" rel="stylesheet">
+    <link href="css/thumbs.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="header__wrapper">
+            <div class="header__start">
+                <button class="header__hamburger">&#9776;</button>
+            </div>
+            <div class="header__center">
+                <span class="header__title">
+                    <a href="./index.html"><img src=./imgs/logo.png alt="logo" width="90px"></a>
+                </span>
+            </div>
+            <div class="header__end">
+                <button class="header__cart">
+                    <img src="./imgs/parcel.png" alt="cart" width="21px">
+                </button>
+            </div>
+        </div>
+        <!-- 슬라이드 메뉴 -->
+        <nav id="nav__slide" class="nav__slide">
+            <div class="nav__wrapper">
+                <div class="member__state">
+                    <p class="member__information">
+                        <a href="./signIn.html">SIGN IN</a>
+                        <a href="#">ORDER</a>
+                        <a href="#">MYPAGE</a>
+                    </p>
+                </div>
+                <div class="nav__menu">
+                    <ul>
+                        <li class="nav__store">
+                            <a href="#" class="title">STORE</a>
+                            <ul class="dropdown">
+                                <li><a href="./product.html?menu=NEW">NEW</a></li>
+                                <li><a href="./product.html?menu=ALL ITEMS">ALL ITEMS</a></li>
+                                <li><a href="./product.html?menu=RING">RING</a></li>
+                                <li><a href="./product.html?menu=EARRING">EARRING</a></li>
+                                <li><a href="./product.html?menu=NECKLACE">NECKLACE</a></li>
+                                <li><a href="./product.html?menu=OTHER">OTHER</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav__coll">
+                            <a href="./collection.html">COLLECTION</a>
+                        </li>
+                        <li class="nav__us">
+                            <a href="./aboutUs.html">ABOUT US</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- 슬라이드 메뉴 끝 -->
+
+    <div class="main__wrapper">
+        <div class="main__title">
+            <h1 id="main_text"></h1>
+        </div>
+    </div>
+    <section class="thumbs">
+        <div class="thumbs__wrapper">
+            <div class="thumbs__item">
+                <img class="thumbs__thumbnail" src="./imgs/item1.JPG" alt="1">
+                <div class="thumbs__info">
+                    <div class="thumbs__text">
+                        <h3 class="thumbs__text--title">dia pattermed ring color</h3>
+                        <p class="thumbs__text--price">59,500 won</p>
+                    </div>
+                </div>
+            </div>
+            <div class="thumbs__item">
+                <img class="thumbs__thumbnail" src="./imgs/item2.JPG" alt="2">
+                <div class="thumbs__info">
+                    <div class="thumbs__text">
+                        <h3 class="thumbs__text--title">petite cross necklace</h3>
+                        <p class="thumbs__text--price">104,000 won</p>
+                    </div>
+                </div>
+            </div>
+            <div class="thumbs__item">
+                <img class="thumbs__thumbnail" src="./imgs/item3.JPG" alt="3">
+                <div class="thumbs__info">
+                    <div class="thumbs__text">
+                        <h3 class="thumbs__text--title">rose quartz clasp necklace</h3>
+                        <p class="thumbs__text--price">92,000 won</p>
+                    </div>
+                </div>
+            </div>
+            <div class="thumbs__item">
+                <img class="thumbs__thumbnail" src="./imgs/item4.JPG" alt="4">
+                <div class="thumbs__info">
+                    <div class="thumbs__text">
+                        <h3 class="thumbs__text--title">coat ring slim</h3>
+                        <p class="thumbs__text--price">71,500 won</p>
+                    </div>
+                </div>
+            </div>
+            <div class="thumbs__item">
+                <img class="thumbs__thumbnail" src="./imgs/item1.JPG" alt="1">
+                <div class="thumbs__info">
+                    <div class="thumbs__text">
+                        <h3 class="thumbs__text--title">dia pattermed ring color</h3>
+                        <p class="thumbs__text--price">59,500 won</p>
+                    </div>
+                </div>
+            </div>
+            <div class="thumbs__item">
+                <img class="thumbs__thumbnail" src="./imgs/item2.JPG" alt="2">
+                <div class="thumbs__info">
+                    <div class="thumbs__text">
+                        <h3 class="thumbs__text--title">petite cross necklace</h3>
+                        <p class="thumbs__text--price">104,000 won</p>
+                    </div>
+                </div>
+            </div>
+            <div class="thumbs__item">
+                <img class="thumbs__thumbnail" src="./imgs/item3.JPG" alt="3">
+                <div class="thumbs__info">
+                    <div class="thumbs__text">
+                        <h3 class="thumbs__text--title">rose quartz clasp necklace</h3>
+                        <p class="thumbs__text--price">92,000 won</p>
+                    </div>
+                </div>
+            </div>
+            <div class="thumbs__item">
+                <img class="thumbs__thumbnail" src="./imgs/item4.JPG" alt="4">
+                <div class="thumbs__info">
+                    <div class="thumbs__text">
+                        <h3 class="thumbs__text--title">coat ring slim</h3>
+                        <p class="thumbs__text--price">71,500 won</p>
+                    </div>
+                </div>
+            </div>
+            <div class="thumbs__item">
+                <img class="thumbs__thumbnail" src="./imgs/item1.JPG" alt="1">
+                <div class="thumbs__info">
+                    <div class="thumbs__text">
+                        <h3 class="thumbs__text--title">dia pattermed ring color</h3>
+                        <p class="thumbs__text--price">59,500 won</p>
+                    </div>
+                </div>
+            </div>
+            <div class="thumbs__item">
+                <img class="thumbs__thumbnail" src="./imgs/item2.JPG" alt="2">
+                <div class="thumbs__info">
+                    <div class="thumbs__text">
+                    <h3 class="thumbs__text--title">petite cross necklace</h3>
+                    <p class="thumbs__text--price">104,000 won</p>
+                    </div>
+                </div>
+            </div>
+            <div class="thumbs__item">
+                <img class="thumbs__thumbnail" src="./imgs/item3.JPG" alt="3">
+                <div class="thumbs__info">
+                    <div class="thumbs__text">
+                    <h3 class="thumbs__text--title">rose quartz clasp necklace</h3>
+                    <p class="thumbs__text--price">92,000 won</p>
+                    </div>
+                </div>
+            </div>
+            <div class="thumbs__item">
+                <img class="thumbs__thumbnail" src="./imgs/item4.JPG" alt="4">
+                <div class="thumbs__info">
+                    <div class="thumbs__text">
+                    <h3 class="thumbs__text--title">coat ring slim</h3>
+                    <p class="thumbs__text--price">71,500 won</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <div class="footer">
+        <div class="footer__wrapper">
+            <div class="footer__search">
+                <form action="">
+                    <input type="text" placeholder="">
+                    <button type="submit">search</button>
+                </form>
+            </div>
+            <div class="footer__menu">
+                <ul>
+                    <li><a href="#">AGREEMENT</a></li>
+                    <li><a href="#">GUIDE</a></li>
+                    <li><a href="#">PRIVACY POLICY</a></li>
+                </ul>
+            </div>
+            <div class="footer__time">
+                <ul>
+                    <li>영업시간 : (9 : 00 - 19 : 00)<br>
+                        국민은행 387601 - 04 - 000000
+                    </li>
+                </ul>
+            </div>
+            <div class="footer__info">
+                <ul>
+                    <li>COMPANY FILLOW</li>
+                    <li>OWNER 이예원 | BUSINESS NO 123-12-01234</li>
+                </ul>
+                <address class="footer__address">
+                    <ul>
+                    <li>TEL 010-1234-1234</li>
+                    <li>E-MAIL fillow@gmail.com</li>
+                    <li>ADDRESS 서울특별시 영등포구 여의동</li>
+                    </ul>
+                </address>
+                <p class="footer__copyright">
+                    Copyright © FILLOW All Rights Reserved.
+                </p>
+            </div>
+        </div>
+    </div>
+        
+    <script src="./js/common.js"></script>
+      
+</body>
+</html>
